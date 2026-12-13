@@ -521,7 +521,7 @@
             status.className = "text-center text-sm text-muted";
             status.textContent = "Sending...";
             try {
-                const res = await fetch("http://localhost:5000/api/contact", {
+                const res = await fetch("/api/contact", {
                     method: "POST",
                     headers: { "Content-Type": "application/json" },
                     body: JSON.stringify(Object.fromEntries(new FormData(form))),
